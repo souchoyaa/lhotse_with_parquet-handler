@@ -6,6 +6,7 @@ __all__ = [
     "AudioTarWriter",
     "JsonlShardWriter",
     "LazySharIterator",
+    "ParquetToSharConverter",
     "SharWriter",
     "TarIterator",
     "TarWriter",
